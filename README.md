@@ -1,1 +1,1 @@
-Official downloads of Noted.
+Official downloads of Noted. The program is under Noted's own licence
